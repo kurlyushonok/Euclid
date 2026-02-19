@@ -1,0 +1,534 @@
+@media (max-width: 1200px) {
+    .header {
+        margin-bottom: 40px;
+    }
+
+    .header-logo-link {
+        flex: 0 0 150px;
+    }
+
+    .header-logo {
+        height: 48px;
+    }
+
+    .header-container {
+        padding: 26px 50px;
+        column-gap: 60px;
+    }
+
+    .header__nav {
+        column-gap: 60px;
+    }
+
+    .search-btn {
+        margin-left: 45px;
+    }
+
+    .main {
+        padding: 0 50px;
+    }
+
+    .poster {
+        margin-bottom: 37px;
+    }
+
+    .poster-bckg {
+        background: url(../img/poster1024.jpg) center/cover no-repeat;
+        padding: 160px 77px;
+    }
+
+    .poster__title {
+        font: 800 60px / 73px Montserrat;
+        margin-bottom: 16px;
+    }
+
+    .about-us {
+        margin-bottom: 75px;
+    }
+
+    .poster__descr {
+        font: 700 20px / 24px Montserrat;
+        margin-bottom: 60px;
+    }
+
+    .poster__btn {
+        padding: 25px 35px;
+    }
+
+    .about__descr {
+        margin-bottom: 60px;
+    }
+
+    .small-card {
+        padding: 64px 77px;
+    }
+
+    .about-cards {
+        flex-direction: column;
+        row-gap: 32px;
+    }
+
+    .about-cards__content {
+        bottom: 0;
+    }
+
+    .about-cards-text__descr {
+        max-width: 450px;
+    }
+
+    .about-cards__btn {
+        padding: 17px 35px;
+    }
+
+    .big-card, .about-card-img {
+        max-height: 640px;
+    }
+
+    .stages-section {
+        margin-bottom: 80px;
+    }
+
+    .stages {
+        column-gap: 50px;
+    }
+
+    .stages-left__descr {
+        margin-bottom: 20px;
+    }
+
+    .questions-section {
+        margin-bottom: 80px;
+    }
+
+    .questions {
+        flex-direction: column;
+        row-gap: 32px;
+    }
+
+    .questions__item {
+        padding: 63px;
+        padding-left: 60px;
+    }
+
+    .questions__item__title {
+        max-width: none;
+    }
+
+    .footer-container {
+        padding: 50px;
+    }
+
+    .footer-right {
+        display: none;
+    }
+
+    .footer__input {
+        max-width: 541px;
+        padding: 14px 299px 14px 24px;
+    }
+}
+
+@media (max-width: 992px) {
+    .header-logo-link {
+        flex: 0 0 110px;
+    }
+
+    .header-logo {
+        height: 35px;
+    }
+
+    .header-container {
+        position: relative;
+        padding: 17px 50px;
+        column-gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .header__nav {
+        column-gap: 40px;
+        margin-right: 45px;
+    }
+
+    .search-btn {
+        position: absolute;
+        top: 22px;
+        right: 15px;
+    }
+
+    .nav__item {
+        font: 600 16px / 22px Montserrat;
+    }
+
+    .poster-bckg {
+        background: url(../img/poster768.jpg) center/cover no-repeat;
+        padding: 160px 40px;
+        border-radius: 16px;
+    }
+
+    .poster__title {
+        font: 800 50px / 61px Montserrat;
+        margin-bottom: 16px;
+    }
+
+    .poster__descr {
+        font: 700 18px / 22px Montserrat;
+        margin-bottom: 60px;
+    }
+
+    .poster__btn {
+        padding: 25px 39px;
+        border-radius: 16px;
+    }
+
+    .about__descr {
+        margin-bottom: 52px;
+    }
+
+    .about-cards__content {
+        border-radius: 16px;
+        padding: 32px 40px;
+    }
+
+    .about-cards__descr  {
+        max-width: 366px;
+    }
+
+    .big-card, .about-card-img  {
+        max-height: 650px;
+        border-radius: 25px;
+    }
+
+    .small-card {
+        align-items: center;
+        column-gap: 16px;
+        padding: 35px 40px;
+    }
+
+    .small-card-img {
+        width: 114px;
+        height: 99px;
+    }
+
+    .stages {
+        flex-direction: column-reverse;
+        row-gap: 32px ;
+    }
+
+    .questions__item {
+        padding: 33px 65px 33px 40px;
+    }
+
+    .questions__title {
+        max-width: 563px;
+    }
+
+    .questions__descr {
+        max-width: 563px;
+    }
+
+    .footer-left__nav {
+        display: none;
+    }
+
+    .footer-container {
+        flex-direction: column-reverse;
+    }
+
+    .footer-center {
+        margin-bottom: 50px;
+    }
+
+    .footer__button {
+        padding: 19px 38px;
+    }
+
+    .footer__textarea {
+        max-height: 150px;
+    }
+
+    .footer-logo {
+        margin-bottom: 12px;
+    }
+
+    .footer__input {
+        padding: 14px 0 14px 24px;
+    }
+}
+
+@media (max-width: 732px) {
+    .header-logo-link {
+        margin-bottom: 20px;
+    }
+
+}
+
+@media (max-width: 590px) {
+    .header__nav {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .main {
+        padding: 0 15px;
+    }
+
+    .header {
+        margin-bottom: 20px;
+    }
+
+    .header-container {
+        position: relative;
+        padding: 17px 15px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-logo-link {
+        width: 110px;
+        flex: 0 0 35px;
+        margin-bottom: 20px;
+    }
+
+    .header-logo {
+        height: 35px;
+    }
+
+    .header__nav {
+        flex-wrap: wrap;
+        column-gap: 24px;
+    }
+
+    .search-btn {
+        position: absolute;
+        top: 22px;
+        right: 15px;
+    }
+
+    .poster {
+        margin: 0;
+        margin-bottom: 60px;
+    }
+
+    .poster-bckg {
+        min-height: 308px;
+        padding: 60px 22px;
+    }
+
+    .poster__title {
+        font: 800 20px / 24px Montserrat;
+        text-align: center;
+        margin-bottom: 6px;
+    }
+
+    .poster__descr {
+        font: 700 12px / 15px Montserrat;
+        text-align: center;
+        margin-bottom: 32px;
+    }
+
+    .poster__btn {
+        display: block;
+        margin: 0 auto;
+        padding: 13px 28px;
+        font: 700 12px / 15px Montserrat;
+        border-radius: 8px;
+    }
+
+    .section-title {
+        font: 400 24px / 30px Montserrat;
+        margin-bottom: 20px;
+    }
+
+    .about-cards {
+        row-gap: 28px;
+    }
+
+    .about-us {
+        margin-bottom: 58px;
+    }
+
+    .big-card {
+        border-radius: 16px;
+    }
+
+    .about__descr {
+        margin-bottom: 14px;
+        font: 400 14px / 28px Montserrat;
+    }
+
+    .about-card-img {
+        border-radius: 16px;
+        min-height: 200px;
+    }
+
+    .about-cards__content {
+        position: initial;
+        padding: 5px;
+        background-color: transparent;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .about-cards__descr {
+        margin-bottom: 12px;
+        font: 400 14px / 28px Montserrat;
+        color: #000;
+    }
+
+    .about-cards__btn {
+        padding: 10px 42px;
+        font: 700 12px / 15px Montserrat;
+        color: #FF9900;
+        border: 2px solid #FF9900;
+        border-radius: 8px;
+    }
+
+    .small-card {
+        flex-direction: column;
+        row-gap: 12px;
+        align-items: flex-start;
+        padding: 0;
+        border: none;
+    }
+
+    .small-card-img {
+        width: 64px;
+        height: 49px;
+    }
+
+    .about-cards-text__title {
+        margin-bottom: 4px;
+        font: 500 18px / 22px Montserrat;
+    }
+
+    .about-cards-text__descr {
+        font: 400 14px / 28px Montserrat;
+    }
+
+    .stages {
+        row-gap: 10px;
+    }
+
+    .stages-left__title {
+        font: 500 18px / 32px Montserrat;
+    }
+
+    .stages-left-btns {
+        column-gap: 10px;
+    }
+
+    .stages-left__text {
+        font: 400 14px / 28px Montserrat;
+    }
+
+    .stages-left__descr {
+        margin-bottom: 24px;
+    }
+
+    .stages-button-right {
+        max-width: 118px;
+        padding: 8px 32px;
+        border-radius: 8px;
+        font: 400 12px / 20px Montserrat;
+    }
+
+    .stages-button-left {
+        flex: 1 1 50%;
+        min-width: 162px;
+        padding: 8px 44px;
+        border-radius: 8px;
+        font: 700 12px / 15px Montserrat;
+    }
+
+    .stages-section {
+        margin-bottom: 60px;
+    }
+
+    .stages-right {
+        border-radius: 16px;
+    }
+
+    .questions-section {
+        margin-bottom: 60px;
+    }
+
+    .questions__item {
+        padding: 0;
+        border: none;
+    }
+
+    .questions__item__title {
+        font: 500 18px / 22px Montserrat;
+        margin-bottom: 4px;
+    }
+
+    .questions__descr {
+        font: 400 14px / 28px Montserrat;
+    }
+
+    .footer-container {
+        padding: 30px 15px;
+    }
+
+    .footer__input {
+        padding: 14px 0px 14px 20px;
+    }
+
+    .footer-buttons {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .footer__button {
+        margin-bottom: 11px;
+        padding: 12px 19px;
+        font: 400 12px / 15px Montserrat;
+        border-radius: 8px;
+        width: 162px;
+    }
+
+    .footer_checkbox {
+        margin-bottom: 25px;
+    }
+
+    .footer__title {
+        margin-bottom: -5px;
+    }
+
+    .checkbox__text {
+        padding-left: 2px;
+    }
+
+    .footer-center {
+        margin-bottom: 17px;
+        border-bottom: 1px solid #414141;
+    }
+
+    .footer-left {
+        margin: 0 auto;
+    }
+
+    .footer-left_icons {
+        align-items: center;
+    }
+
+    .footer__textarea {
+        margin-bottom: 0;
+    }
+
+    .footer-logo {
+        width: 131px;
+        height: 42px;
+    }
+
+    .icons__link svg  {
+        width: 40px;
+        height: 40px;
+    }
+
+    .footer__title {
+        font: 400 24px / 29px Montserrat;
+    }
+}
